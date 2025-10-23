@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <title>Migacz</title>
+  <style>
+    html,body {
+      margin:0; height:100%;
+      background:black;
+      transition: background 0.1s linear;
+    }
+  </style>
+  <script>
+    function randomColor() {
+      return `rgb(${Math.random()*255}, ${Math.random()*255}, ${Math.random()*255})`;
+    }
+    window.onload = () => {
+      setInterval(() => {
+        document.body.style.background = randomColor();
+      }, 200); // zmień 200 na inną liczbę dla szybszego lub wolniejszego migania
+    };
+  </script>
+</head>
+<body></body>
+</html>
